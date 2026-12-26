@@ -145,4 +145,35 @@ footer {
     font-size: 13px;
     color: #555;
 }
+.emergency {
+    border: 2px solid #e74c3c;
+}
+
+.emergency-card {
+    background: #fff0f0;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.emergency-card h3 {
+    color: #c0392b;
+    margin-bottom: 10px;
+}
+
+.call-button {
+    display: inline-block;
+    background: #d63031;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 7px;
+    margin-top: 12px;
+}
+
+.notice {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #555;
+}
 
