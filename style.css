@@ -177,3 +177,75 @@ footer {
     color: #555;
 }
 
+/* Modern colourful design */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e0f2ff, #f3e8ff);
+    color: #26334a;
+}
+
+header {
+    background: linear-gradient(120deg, #1565c0, #673ab7);
+    color: white;
+    padding: 35px 15px;
+    text-align: center;
+    border-radius: 0 0 25px 25px;
+}
+
+h1, h2 {
+    font-weight: bold;
+}
+
+section {
+    background: white;
+    margin: 20px 12px;
+    padding: 22px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(50, 60, 100, 0.12);
+}
+
+.card, .service-card {
+    background: linear-gradient(135deg, #e3f2fd, #ede7f6);
+    border-radius: 16px;
+    padding: 20px;
+    margin: 12px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s;
+}
+
+button {
+    background: linear-gradient(120deg, #1976d2, #7e57c2);
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+input {
+    padding: 12px;
+    border: 2px solid #90caf9;
+    border-radius: 12px;
+    max-width: 100%;
+}
+
+.emergency {
+    border: 2px solid #ef5350;
+    background: #fff5f5;
+}
+
+footer {
+    background: #26334a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px 20px 0 0;
+}
+
+
