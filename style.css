@@ -1,251 +1,223 @@
+/* ===== GENERAL DESIGN ===== */
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, sans-serif;
 }
 
 body {
-    background: #f0f6ff;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #e3f2fd, #f3e5f5);
     color: #263238;
-}
-
-header {
-    background: #0879c9;
-    color: white;
-    text-align: center;
-    padding: 25px 12px;
-}
-
-header h1 {
-    font-size: 25px;
-    margin-bottom: 10px;
-}
-
-header p {
-    font-size: 15px;
-}
-
-main {
-    width: 90%;
-    max-width: 850px;
-    margin: 25px auto;
-}
-
-section {
-    background: white;
-    padding: 22px;
-    margin-bottom: 20px;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
-}
-
-h2 {
-    color: #0879c9;
-    margin-bottom: 15px;
-}
-
-p {
     line-height: 1.6;
 }
 
-button {
-    background: #0879c9;
-    color: white;
-    border: none;
-    padding: 12px 20px;
-    border-radius: 7px;
-    margin-top: 12px;
-    cursor: pointer;
-    font-size: 15px;
-}
-
-button:hover {
-    background: #005b9a;
-}
-
-input {
-    width: 100%;
-    padding: 13px;
-    border: 1px solid #aaa;
-    border-radius: 7px;
-    margin-top: 10px;
-    font-size: 15px;
-}
-
-.service-card {
-    background: #e7f3ff;
-    padding: 18px;
-    margin: 12px 0;
-    border-left: 5px solid #0879c9;
-    border-radius: 8px;
-}
-
-.service-card h3 {
-    color: #075c9e;
-    margin-bottom: 7px;
-}
-
-#location {
-    margin-top: 12px;
-    color: #0879c9;
-}
-
-footer {
-    background: #075c9e;
-    color: white;
-    text-align: center;
-    padding: 20px;
-    margin-top: 30px;
-}
-
-@media (max-width: 600px) {
-    header h1 {
-        font-size: 21px;
-    }
-
-    main {
-        width: 94%;
-    }
-
-    section {
-        padding: 17px;
-    }
-}
-
-.emergency {
-    border: 2px solid #e74c3c;
-}
-
-.emergency-card {
-    background: #fff0f0;
-    padding: 20px;
-    border-radius: 10px;
-    text-align: center;
-}
-
-.emergency-card h3 {
-    color: #c0392b;
-    margin-bottom: 10px;
-}
-
-.call-button {
-    display: inline-block;
-    background: #d63031;
-    color: white;
-    text-decoration: none;
-    padding: 12px 25px;
-    border-radius: 7px;
-    margin-top: 12px;
-}
-
-.notice {
-    margin-top: 15px;
-    font-size: 13px;
-    color: #555;
-}
-.emergency {
-    border: 2px solid #e74c3c;
-}
-
-.emergency-card {
-    background: #fff0f0;
-    padding: 20px;
-    border-radius: 10px;
-    text-align: center;
-}
-
-.emergency-card h3 {
-    color: #c0392b;
-    margin-bottom: 10px;
-}
-
-.call-button {
-    display: inline-block;
-    background: #d63031;
-    color: white;
-    text-decoration: none;
-    padding: 12px 25px;
-    border-radius: 7px;
-    margin-top: 12px;
-}
-
-.notice {
-    margin-top: 15px;
-    font-size: 13px;
-    color: #555;
-}
-
-/* Modern colourful design */
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #e0f2ff, #f3e8ff);
-    color: #26334a;
-}
+/* ===== HEADER ===== */
 
 header {
     background: linear-gradient(120deg, #1565c0, #673ab7);
     color: white;
-    padding: 35px 15px;
     text-align: center;
-    border-radius: 0 0 25px 25px;
+    padding: 45px 15px;
+    border-radius: 0 0 30px 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
 }
 
-h1, h2 {
-    font-weight: bold;
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+/* ===== MAIN SECTIONS ===== */
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 15px;
 }
 
 section {
     background: white;
-    margin: 20px 12px;
-    padding: 22px;
-    border-radius: 18px;
-    box-shadow: 0 5px 18px rgba(50, 60, 100, 0.12);
+    margin: 22px 0;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 18px rgba(50,60,100,0.12);
 }
 
-.card, .service-card {
-    background: linear-gradient(135deg, #e3f2fd, #ede7f6);
-    border-radius: 16px;
-    padding: 20px;
-    margin: 12px 0;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-    transition: transform 0.2s;
+section h2 {
+    color: #4527a0;
+    margin-bottom: 15px;
 }
+
+/* ===== WELCOME SECTION ===== */
+
+.welcome {
+    text-align: center;
+    background: linear-gradient(135deg, #ffffff, #e1f5fe);
+}
+
+.welcome p {
+    margin: 12px 0;
+}
+
+/* ===== SEARCH SECTION ===== */
+
+.search {
+    background: linear-gradient(135deg, #ffffff, #ede7f6);
+    text-align: center;
+}
+
+input {
+    width: 65%;
+    max-width: 100%;
+    padding: 13px;
+    border: 2px solid #90caf9;
+    border-radius: 12px;
+    font-size: 15px;
+    margin: 8px 0;
+    outline: none;
+}
+
+input:focus {
+    border-color: #673ab7;
+}
+
+/* ===== BUTTONS ===== */
 
 button {
     background: linear-gradient(120deg, #1976d2, #7e57c2);
     color: white;
     border: none;
-    padding: 13px 22px;
+    padding: 13px 24px;
     border-radius: 25px;
     font-size: 16px;
+    font-weight: bold;
     cursor: pointer;
+    margin: 8px;
+    box-shadow: 0 4px 10px rgba(63,81,181,0.2);
 }
 
 button:hover {
     opacity: 0.9;
 }
 
-input {
-    padding: 12px;
-    border: 2px solid #90caf9;
-    border-radius: 12px;
-    max-width: 100%;
+/* ===== SERVICE CARDS ===== */
+
+.services {
+    background: #ffffff;
 }
+
+.service-card {
+    background: linear-gradient(135deg, #e3f2fd, #ede7f6);
+    padding: 22px;
+    margin: 15px 0;
+    border-radius: 16px;
+    border-left: 6px solid #673ab7;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s;
+}
+
+.service-card h3 {
+    color: #1565c0;
+    margin-bottom: 8px;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+}
+
+/* ===== HOSPITAL RESULTS ===== */
+
+.results-section {
+    background: linear-gradient(135deg, #ffffff, #e8eaf6);
+}
+
+/* ===== EMERGENCY CONTACTS ===== */
 
 .emergency {
+    background: linear-gradient(135deg, #fff5f5, #ffe0e0);
     border: 2px solid #ef5350;
-    background: #fff5f5;
+    text-align: center;
 }
+
+.emergency h2 {
+    color: #c62828;
+}
+
+.emergency-card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    margin-top: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.emergency-card h3 {
+    color: #c62828;
+    margin-bottom: 10px;
+}
+
+.call-button {
+    display: inline-block;
+    background: linear-gradient(120deg, #e53935, #c62828);
+    color: white;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.notice {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #555;
+}
+
+/* ===== FOOTER ===== */
 
 footer {
-    background: #26334a;
+    background: linear-gradient(120deg, #263238, #4527a0);
     color: white;
     text-align: center;
-    padding: 20px;
-    border-radius: 20px 20px 0 0;
+    padding: 25px 15px;
+    margin-top: 25px;
+    border-radius: 25px 25px 0 0;
 }
 
+/* ===== MOBILE RESPONSIVE DESIGN ===== */
 
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 18px;
+        margin: 16px 0;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    button {
+        width: auto;
+        max-width: 100%;
+    }
+
+    .service-card {
+        padding: 18px;
+    }
+
+}
