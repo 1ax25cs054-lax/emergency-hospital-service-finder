@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Hospital & Service Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏥 Emergency Hospital & Service Finder</h1>
+        <p>Find nearby medical services quickly</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Welcome!</h2>
+            <p>Find hospitals and emergency medical services near you.</p>
+            <button onclick="getLocation()">📍 Find My Location</button>
+            <p id="location">Your location will appear here.</p>
+        </section>
+
+        <section class="search">
+            <h2>Search Hospitals</h2>
+            <input type="text" id="searchInput"
+                placeholder="Enter hospital or location">
+            <button onclick="searchHospital()">Search</button>
+        </section>
+
+        <section class="services">
+            <h2>Emergency Services</h2>
+            <div class="service-card">
+                <h3>🏥 Hospitals</h3>
+                <p>Find nearby hospitals.</p>
+            </div>
+            <div class="service-card">
+                <h3>🚑 Ambulance</h3>
+                <p>Find ambulance services.</p>
+            </div>
+            <div class="service-card">
+                <h3>💊 Medical Services</h3>
+                <p>Find nearby medical facilities.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Hospital Results</h2>
+            <div id="results">
+                <p>Search results will appear here.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Emergency Hospital & Service Finder</p>
+        <p>College Mini Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
