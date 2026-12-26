@@ -2,6 +2,7 @@
 let userLatitude = null;
 let userLongitude = null;
 
+// GET USER LOCATION
 function getLocation() {
     const locationText = document.getElementById("location");
 
@@ -21,15 +22,10 @@ function getLocation() {
             locationText.textContent =
                 "Location detected successfully!";
 
-            const results = document.getElementById("results");
-
-            results.innerHTML = `
-                <p>Your location is available.</p>
-                <a href="https://www.google.com/maps/search/hospitals/@${userLatitude},${userLongitude},14z"
-                   target="_blank" rel="noopener">
-                   View nearby hospitals on Google Maps
-                </a>
-            `;
+            showMapLink(
+                "hospitals",
+                "Nearby hospitals"
+            );
         },
         function(error) {
             locationText.textContent =
@@ -38,6 +34,36 @@ function getLocation() {
     );
 }
 
+// DISPLAY GOOGLE MAPS LINK
+function showMapLink(category, message) {
+    const results = document.getElementById("results");
+
+    let query = category;
+
+    if (userLatitude !== null && userLongitude !== null) {
+        query += " near " + userLatitude + "," + userLongitude;
+    }
+
+    const mapLink =
+        "https://www.google.com/maps/search/?api=1&query=" +
+        encodeURIComponent(query);
+
+    results.textContent = "";
+
+    const paragraph = document.createElement("p");
+    paragraph.textContent = message;
+
+    const link = document.createElement("a");
+    link.href = mapLink;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.textContent = "View on Google Maps";
+
+    results.appendChild(paragraph);
+    results.appendChild(link);
+}
+
+// HOSPITAL SEARCH
 function searchHospital() {
     const searchInput =
         document.getElementById("searchInput").value.trim();
@@ -50,17 +76,37 @@ function searchHospital() {
         return;
     }
 
-    const searchQuery =
-        encodeURIComponent(searchInput + " hospitals");
+    let query = searchInput + " hospitals";
 
-    const mapLink =
-        "https://www.google.com/maps/search/" + searchQuery;
+    if (userLatitude !== null && userLongitude !== null) {
+        query += " near " + userLatitude + "," + userLongitude;
+    }
 
-    results.innerHTML = `
-        <p>Search for: ${searchInput}</p>
-        <a href="${mapLink}"
-           target="_blank" rel="noopener">
-           View hospital search results on Google Maps
-        </a>
-    `;
+    showMapLink(query, "Hospital search results:");
 }
+
+// CLICKABLE EMERGENCY SERVICE CARDS
+document.querySelectorAll(".service-card").forEach(function(card) {
+
+    card.style.cursor = "pointer";
+
+    card.addEventListener("click", function() {
+
+        const heading = card.querySelector("h3").textContent;
+
+        if (heading.includes("Hospitals")) {
+            showMapLink("hospitals", "Nearby hospitals:");
+        }
+
+        else if (heading.includes("Ambulance")) {
+            showMapLink("ambulance services", "Ambulance services:");
+        }
+
+        else if (heading.includes("Medical")) {
+            showMapLink("medical stores", "Nearby medical stores:");
+        }
+
+    });
+
+});
+
