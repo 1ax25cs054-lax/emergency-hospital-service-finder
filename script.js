@@ -108,5 +108,6 @@ document.querySelectorAll(".service-card").forEach(function(card) {
 
     });
 
-});
+}
+);
 
