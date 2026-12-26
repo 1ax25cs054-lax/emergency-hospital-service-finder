@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -16,6 +17,7 @@
 
     <main>
 
+        <!-- Welcome Section -->
         <section class="welcome">
             <h2>👋 Welcome!</h2>
             <p>Find hospitals and emergency medical services near you.</p>
@@ -27,6 +29,7 @@
             <p id="location">Your location will appear here.</p>
         </section>
 
+        <!-- Hospital Search -->
         <section class="search">
             <h2>🔍 Search Hospitals</h2>
 
@@ -41,25 +44,30 @@
             </button>
         </section>
 
+        <!-- Clickable Emergency Services -->
         <section class="services">
             <h2>🚑 Emergency Services</h2>
 
-            <div class="service-card">
+            <div class="service-card"
+                 onclick="showMapLink('hospitals', 'Nearby hospitals:')">
                 <h3>🏥 Hospitals</h3>
-                <p>Find nearby hospitals.</p>
+                <p>Tap to find nearby hospitals.</p>
             </div>
 
-            <div class="service-card">
+            <div class="service-card"
+                 onclick="showMapLink('ambulance services', 'Ambulance services:')">
                 <h3>🚑 Ambulance</h3>
-                <p>Find ambulance services.</p>
+                <p>Tap to search ambulance services.</p>
             </div>
 
-            <div class="service-card">
+            <div class="service-card"
+                 onclick="showMapLink('medical stores', 'Nearby medical stores:')">
                 <h3>💊 Medical Services</h3>
-                <p>Find nearby medical facilities.</p>
+                <p>Tap to find nearby medical stores.</p>
             </div>
         </section>
 
+        <!-- Hospital Results -->
         <section class="results-section">
             <h2>📋 Hospital Results</h2>
 
@@ -68,7 +76,7 @@
             </div>
         </section>
 
-        <!-- Emergency Contacts: only one section -->
+        <!-- Emergency Contacts - Only Once -->
         <section class="emergency">
             <h2>🚨 Emergency Contacts</h2>
 
@@ -92,6 +100,7 @@
 
     </main>
 
+    <!-- Footer -->
     <footer>
         <p>🏥 Emergency Hospital & Service Finder</p>
         <p>College Mini Project</p>
